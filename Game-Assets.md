@@ -11,4 +11,4 @@ A top down set of tank game assets.
 
 ## Harvest
 A fruit dropping game for ludum dare #52
-~[Harvest](https://github.com/joeyshipley/osga_2d/blob/master/Harvest/screen.PNG)
+![Harvest](https://github.com/joeyshipley/osga_2d/blob/master/Harvest/screen.PNG)
